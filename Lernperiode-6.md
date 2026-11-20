@@ -114,20 +114,21 @@ Heute habe ich alle geplanten Aufgaben erledigt. Ich habe Konstruktoren und Prop
 
 ### Planung 20.11.2026
 
-- [ ] Mindestens zwei Klassen miteinander verbinden.
-- [ ] Eine passende Assoziation umsetzen.
-- [ ] Mindestens zwei unnötige Codewiederholungen verbessern.
-- [ ] Die Zusammenarbeit der Klassen testen.
+- [x] Mindestens zwei Klassen miteinander verbinden.
+- [x] Eine passende Assoziation umsetzen.
+- [x] Mindestens zwei unnötige Codewiederholungen verbessern.
+- [x] Die Zusammenarbeit der Klassen testen.
 
 #### Tagesreflexion
 
-Ihr Text...
+Heute habe ich Klassen miteinander verbunden, eine Assoziation umgesetzt und Codewiederholungen verbessert. Anschliessend habe ich getestet, ob die Klassen richtig zusammenarbeiten. Dabei habe ich gelernt, meinen Code übersichtlicher zu gestalten.
 
 ### Planung 27.11.2026
 
-- [ ] Ihr Text...
-- [ ] Ihr Text...
-- [ ] Ihr Text...
+- [ ] Eine Basisklasse erstellen.
+- [ ] Mindestens zwei abgeleitete Klassen programmieren.
+- [ ] Ein Interface oder eine abstrakte Klasse sinnvoll einsetzen.
+- [ ] Die neuen Klassen mit mindestens zwei Testfällen überprüfen.
 
 #### Tagesreflexion
 
