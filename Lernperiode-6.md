@@ -125,20 +125,22 @@ Heute habe ich Klassen miteinander verbunden, eine Assoziation umgesetzt und Cod
 
 ### Planung 27.11.2026
 
-- [ ] Eine Basisklasse erstellen.
-- [ ] Mindestens zwei abgeleitete Klassen programmieren.
-- [ ] Ein Interface oder eine abstrakte Klasse sinnvoll einsetzen.
-- [ ] Die neuen Klassen mit mindestens zwei Testfällen überprüfen.
+- [x] Eine Basisklasse erstellen.
+- [x] Mindestens zwei abgeleitete Klassen programmieren.
+- [x] Ein Interface oder eine abstrakte Klasse sinnvoll einsetzen.
+- [x] Die neuen Klassen mit mindestens zwei Testfällen überprüfen.
 
 #### Tagesreflexion
 
-Ihr Text...
+Heute habe ich eine Basisklasse erstellt und mindestens zwei davon abgeleitete Klassen programmiert. Ausserdem habe ich ein Interface oder eine abstrakte Klasse sinnvoll eingesetzt. Anschliessend habe ich meine neuen Klassen mit mindestens zwei Testfällen getestet und überprüft, ob alles funktioniert.
 
 ### Planung 04.12.2026
 
-- [ ] Ihr Text...
-- [ ] Ihr Text...
-- [ ] Ihr Text...
+- [ ] Mindestens zwei Methoden überarbeiten.
+- [ ] Rückgabewerte der wichtigen Methoden überprüfen.
+- [ ] Polymorphie oder Interfaces sinnvoll einsetzen.
+- [ ] Mindestens drei Testfälle durchführen.
+
 
 #### Tagesreflexion
 
