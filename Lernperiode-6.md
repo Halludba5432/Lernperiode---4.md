@@ -136,21 +136,23 @@ Heute habe ich eine Basisklasse erstellt und mindestens zwei davon abgeleitete K
 
 ### Planung 04.12.2026
 
-- [ ] Mindestens zwei Methoden überarbeiten.
-- [ ] Rückgabewerte der wichtigen Methoden überprüfen.
-- [ ] Polymorphie oder Interfaces sinnvoll einsetzen.
-- [ ] Mindestens drei Testfälle durchführen.
+- [x] Mindestens zwei Methoden überarbeiten.
+- [x] Rückgabewerte der wichtigen Methoden überprüfen.
+- [x] Polymorphie oder Interfaces sinnvoll einsetzen.
+- [x] Mindestens drei Testfälle durchführen.
 
 
 #### Tagesreflexion
 
-Ihr Text...
+Heute habe ich die Zusammenarbeit meiner Klassen verbessert und verschiedene Methoden überprüft. Besonders wichtig war, dass die Methoden die richtigen Werte zurückgeben und ihre Aufgaben klar erfüllen. Durch die Tests konnte ich feststellen, ob die Änderungen funktioniert haben. Ich habe gelernt, dass ich nach jeder grösseren Änderung den Code erneut testen sollte.
+
 
 ### Planung 11.12.2026
 
-- [ ] Ihr Text...
-- [ ] Ihr Text...
-- [ ] Ihr Text...
+- [ ] Mindestens drei verschiedene Testfälle durchführen.
+- [ ] Gefundene Fehler dokumentieren und korrigieren.
+- [ ] Mindestens drei unklare Namen oder Codeabschnitte verbessern.
+- [ ] Die wichtigsten Funktionen erneut testen.
 
 #### Tagesreflexion
 
