@@ -149,20 +149,21 @@ Heute habe ich die Zusammenarbeit meiner Klassen verbessert und verschiedene Met
 
 ### Planung 11.12.2026
 
-- [ ] Mindestens drei verschiedene Testfälle durchführen.
-- [ ] Gefundene Fehler dokumentieren und korrigieren.
-- [ ] Mindestens drei unklare Namen oder Codeabschnitte verbessern.
-- [ ] Die wichtigsten Funktionen erneut testen.
+- [X] Mindestens drei verschiedene Testfälle durchführen.
+- [X] Gefundene Fehler dokumentieren und korrigieren.
+- [X] Mindestens drei unklare Namen oder Codeabschnitte verbessern.
+- [X] Die wichtigsten Funktionen erneut testen.
 
 #### Tagesreflexion
 
-Ihr Text...
+Heute habe ich mich hauptsächlich mit der Qualität meines Codes beschäftigt. Beim Testen habe ich darauf geachtet, nicht nur den normalen Ablauf zu prüfen, sondern auch mögliche Fehlerfälle zu berücksichtigen. Ich habe gemerkt, dass Tests helfen, Probleme früh zu erkennen. In Zukunft möchte ich Tests regelmässig während der Entwicklung durchführen und nicht erst am Schluss.
 
 ### Planung 18.12.2026
 
-- [ ] Ihr Text...
-- [ ] Ihr Text...
-- [ ] Ihr Text...
+- [ ] Alle noch fehlenden Projektfunktionen fertigstellen.
+- [ ] Mindestens fünf wichtige Methoden dokumentieren.
+- [ ] Den gesamten Code auf unnötige Wiederholungen überprüfen.
+- [ ] Die Projektdokumentation und Screenshots vorbereiten.
 
 #### Tagesreflexion
 
